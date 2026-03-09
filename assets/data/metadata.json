@@ -1,0 +1,548 @@
+{
+  "mirrors": [
+    {
+      "file": "led_mirror_1.jpg",
+      "alt": "Led Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "led-mirrors",
+      "label": "LED Mirrors"
+    },
+    {
+      "file": "led_mirror_2.jpg",
+      "alt": "Led Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "led-mirrors",
+      "label": "LED Mirrors"
+    },
+    {
+      "file": "led_mirror_3.jpg",
+      "alt": "Led Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "led-mirrors",
+      "label": "LED Mirrors"
+    },
+    {
+      "file": "black_framed_mirror_4.jpg",
+      "alt": "Black Framed Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "framed-mirrors",
+      "label": "Framed Mirrors"
+    },
+    {
+      "file": "gold_framed_mirror_5.jpg",
+      "alt": "Gold Framed Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "framed-mirrors",
+      "label": "Framed Mirrors"
+    },
+    {
+      "file": "silver_framed_mirror_6.jpg",
+      "alt": "Silver Framed Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "framed-mirrors",
+      "label": "Framed Mirrors"
+    },
+    {
+      "file": "landscape_beveled_mirror_7.jpg",
+      "alt": "Landscape Beveled Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "beveled-mirrors",
+      "label": "Beveled Mirrors"
+    },
+    {
+      "file": "potrait_beveled_mirror_8.jpg",
+      "alt": "Portrait Beveled Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "beveled-mirrors",
+      "label": "Beveled Mirrors"
+    },
+    {
+      "file": "big_beveled_mirror_9.jpg",
+      "alt": "Big Beveled Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "beveled-mirrors",
+      "label": "Beveled Mirrors"
+    },
+    {
+      "file": "space_enhancing_decorative_mirror_dining_10.jpg",
+      "alt": "Space Enhancing Decorative Mirror Dining available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "decorative-mirrors",
+      "label": "Decorative Mirrors"
+    },
+    {
+      "file": "space_enhancing_mirror_decorative_living_room_11.jpg",
+      "alt": "Space Enhancing Mirror Decorative Living Room available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "decorative-mirrors",
+      "label": "Decorative Mirrors"
+    },
+    {
+      "file": "circle_oval_decorative_mirror_12.jpg",
+      "alt": "Circle Oval Decorative Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "decorative-mirrors",
+      "label": "Decorative Mirrors"
+    },
+    {
+      "file": "living_space_jumbo_mirror_13.jpg",
+      "alt": "Living Space Jumbo Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "jumbo-mirrors",
+      "label": "Jumbo Mirrors"
+    },
+    {
+      "file": "yoga_room_jumbo_mirror_14.jpg",
+      "alt": "Yoga Room Jumbo Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "jumbo-mirrors",
+      "label": "Jumbo Mirrors"
+    },
+    {
+      "file": "gym_jumbo_mirror_15.jpg",
+      "alt": "Gym Jumbo Mirror available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "jumbo-mirrors",
+      "label": "Jumbo Mirrors"
+    }
+  ],
+  "shower-doors": [
+    {
+      "file": "angled_glass_shower_doors_enclosed_silver_1.jpg",
+      "alt": "Angled Glass Shower Doors Enclosed Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "angled_shower_glass_doors_enclosed_black_2.jpg",
+      "alt": "Angled Shower Glass Doors Enclosed Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "angled_shower_glass_doors_enclosed_black_3.jpg",
+      "alt": "Angled Shower Glass Doors Enclosed Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "angled_shower_glass_doors_enclosed_black_4.jpg",
+      "alt": "Angled Shower Glass Doors Enclosed Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "angled_shower_glass_doors_enclosed_black_5.jpg",
+      "alt": "Angled Shower Glass Doors Enclosed Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "angled_shower_glass_doors_enclosed_black_6.jpg",
+      "alt": "Angled Shower Glass Doors Enclosed Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "angle-shower",
+      "label": "Angle Shower"
+    },
+    {
+      "file": "gold_sliding_glass_shower_doors_7.jpg",
+      "alt": "Gold Sliding Glass Shower Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-shower",
+      "label": "Sliding Shower Doors"
+    },
+    {
+      "file": "black_sliding_glass_shower_door_8.jpg",
+      "alt": "Black Sliding Glass Shower Door available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-shower",
+      "label": "Sliding Shower Doors"
+    },
+    {
+      "file": "silver_sliding_glass_shower_door_9.jpg",
+      "alt": "Silver Sliding Glass Shower Door available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-shower",
+      "label": "Sliding Shower Doors"
+    },
+    {
+      "file": "sauna_glass_doors_10.jpg",
+      "alt": "Sauna Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sauna-shower",
+      "label": "Sauna Showers"
+    },
+    {
+      "file": "sauna_shower_glass_door_11.jpg",
+      "alt": "Sauna Shower Glass Door available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sauna-shower",
+      "label": "Sauna Showers"
+    },
+    {
+      "file": "sauna_shower_glass_doors_12.jpg",
+      "alt": "Sauna Shower Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sauna-shower",
+      "label": "Sauna Showers"
+    }
+  ],
+  "railings": [
+    {
+      "file": "floated_glass_railing_silver_1.jpg",
+      "alt": "Floated Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "floated-railing",
+      "label": "Floated Glass Railing"
+    },
+    {
+      "file": "floated_glass_railing_2.jpg",
+      "alt": "Floated Glass Railing available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "floated-railing",
+      "label": "Floated Glass Railing"
+    },
+    {
+      "file": "floated_glass_railing_silver_3.jpg",
+      "alt": "Floated Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "floated-railing",
+      "label": "Floated Glass Railing"
+    },
+    {
+      "file": "glass_post_railing_silver_4.jpg",
+      "alt": "Glass Post Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "post-railing",
+      "label": "Glass Post Railing"
+    },
+    {
+      "file": "glass_post_railing_silver_5.jpg",
+      "alt": "Glass Post Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "post-railing",
+      "label": "Glass Post Railing"
+    },
+    {
+      "file": "glass_post_railing_silver_6.jpg",
+      "alt": "Glass Post Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "post-railing",
+      "label": "Glass Post Railing"
+    },
+    {
+      "file": "mini_post_glass_railing_black_7.jpg",
+      "alt": "Mini Post Glass Railing Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "mini-post-railing",
+      "label": "Mini Post Railing"
+    },
+    {
+      "file": "mini_post_glass_railing_silver_8.jpg",
+      "alt": "Mini Post Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "mini-post-railing",
+      "label": "Mini Post Railing"
+    },
+    {
+      "file": "mini_post_glass_railing_gold_9.jpg",
+      "alt": "Mini Post Glass Railing Gold available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "mini-post-railing",
+      "label": "Mini Post Railing"
+    },
+    {
+      "file": "base_shoe_glass_railing_silver_10.jpg",
+      "alt": "Base Shoe Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "base-shoe-railing",
+      "label": "Base Shoe Railing"
+    },
+    {
+      "file": "base_shoe_glass_railing_silver_11.jpg",
+      "alt": "Base Shoe Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "base-shoe-railing",
+      "label": "Base Shoe Railing"
+    },
+    {
+      "file": "base_shoe_glass_railing_silver_12.jpg",
+      "alt": "Base Shoe Glass Railing Silver available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "base-shoe-railing",
+      "label": "Base Shoe Railing"
+    },
+    {
+      "file": "cable_railing_13.jpg",
+      "alt": "Cable Railing available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "cable-railing",
+      "label": "Cable Railing"
+    },
+    {
+      "file": "cable_railing_14.jpg",
+      "alt": "Cable Railing available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "cable-railing",
+      "label": "Cable Railing"
+    }
+  ],
+  "windows": [
+    {
+      "file": "luxury_home_windows_1.jpg",
+      "alt": "Luxury Home Windows available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "luxury-homes",
+      "label": "Luxury Homes"
+    },
+    {
+      "file": "luxury_home_windows_2.jpg",
+      "alt": "Luxury Home Windows available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "luxury-homes",
+      "label": "Luxury Homes"
+    },
+    {
+      "file": "luxury_home_windows_3.jpg",
+      "alt": "Luxury Home Windows available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "luxury-homes",
+      "label": "Luxury Homes"
+    },
+    {
+      "file": "luxury_home_windows_4.jpg",
+      "alt": "Luxury Home Windows available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "luxury-homes",
+      "label": "Luxury Homes"
+    },
+    {
+      "file": "corner_windows_rounded_5.jpg",
+      "alt": "Corner Windows Rounded available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "corner-windows",
+      "label": "Corner Windows"
+    },
+    {
+      "file": "corner_window_sharp_6.jpg",
+      "alt": "Corner Window Sharp available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "corner-windows",
+      "label": "Corner Windows"
+    },
+    {
+      "file": "corner_windows_sharp_7.jpg",
+      "alt": "Corner Windows Sharp available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "corner-windows",
+      "label": "Corner Windows"
+    },
+    {
+      "file": "corner_windows_rounded_dark_8.jpg",
+      "alt": "Corner Windows Rounded Dark available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "corner-windows",
+      "label": "Corner Windows"
+    },
+    {
+      "file": "panoramic_window_black_9.jpg",
+      "alt": "Panoramic Window Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "panoramic-windows",
+      "label": "Panoramic Windows"
+    },
+    {
+      "file": "panoramic_window_10.jpg",
+      "alt": "Panoramic Window available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "panoramic-windows",
+      "label": "Panoramic Windows"
+    },
+    {
+      "file": "panoramic_window_sharp_corner_11.jpg",
+      "alt": "Panoramic Window Sharp Corner available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "panoramic-windows",
+      "label": "Panoramic Windows"
+    },
+    {
+      "file": "panoramic_windows_black_12.jpg",
+      "alt": "Panoramic Windows Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "panoramic-windows",
+      "label": "Panoramic Windows"
+    }
+  ],
+  "exterior-doors": [
+    {
+      "file": "sliding_glass_door_white_1.jpg",
+      "alt": "Sliding Glass Door White available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-doors",
+      "label": "Sliding Doors"
+    },
+    {
+      "file": "sliding_glass_door_black_2.jpg",
+      "alt": "Sliding Glass Door Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-doors",
+      "label": "Sliding Doors"
+    },
+    {
+      "file": "sliding_glass_door_tan_3.jpg",
+      "alt": "Sliding Glass Door Tan available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-doors",
+      "label": "Sliding Doors"
+    },
+    {
+      "file": "sliding_glass_door_black_big_4.jpg",
+      "alt": "Sliding Glass Door Black Big available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-doors",
+      "label": "Sliding Doors"
+    },
+    {
+      "file": "sliding_glass_door_black_5.jpg",
+      "alt": "Sliding Glass Door Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "sliding-doors",
+      "label": "Sliding Doors"
+    },
+    {
+      "file": "entrance_door_right_sidelight_black_6.jpg",
+      "alt": "Entrance Door With Right Sidelight Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "entrance-doors",
+      "label": "Entrance Doors"
+    },
+    {
+      "file": "entrance_double_doors_sidelights_black_7.jpg",
+      "alt": "Entrance Double Doors Sidelights Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "entrance-doors",
+      "label": "Entrance Doors"
+    },
+    {
+      "file": "entrance_door_black_8.jpg",
+      "alt": "Entrance Door Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "entrance-doors",
+      "label": "Entrance Doors"
+    },
+    {
+      "file": "french_door_black_9.jpg",
+      "alt": "French Door Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "french-doors",
+      "label": "French Doors"
+    },
+    {
+      "file": "french_door_white_10.jpg",
+      "alt": "French Door White available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "french-doors",
+      "label": "French Doors"
+    },
+    {
+      "file": "french_door_black_sidelights_11.jpg",
+      "alt": "French Door Black Sidelights available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "french-doors",
+      "label": "French Doors"
+    },
+    {
+      "file": "bifold_doors_black_12.jpg",
+      "alt": "Bifold Doors Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "bifold-doors",
+      "label": "Bifold Doors"
+    },
+    {
+      "file": "bifold_doors_black_13.jpg",
+      "alt": "Bifold Doors Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "bifold-doors",
+      "label": "Bifold Doors"
+    },
+    {
+      "file": "bifold_doors_black_14.jpg",
+      "alt": "Bifold Doors Black available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "bifold-doors",
+      "label": "Bifold Doors"
+    },
+    {
+      "file": "bifold_doors_white_15.jpg",
+      "alt": "Bifold Doors White available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "bifold-doors",
+      "label": "Bifold Doors"
+    }
+  ],
+  "commercial": [
+    {
+      "file": "commercial_glass_storefront_1.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_storefront_2.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_storefront_3.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_storefront_4.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_storefront_5.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_storefront_6.jpg",
+      "alt": "Commercial Glass Storefront available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "storefronts",
+      "label": "Storefronts"
+    },
+    {
+      "file": "commercial_glass_doors_7.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_doors_8.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_doors_9.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_doors_10.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_doors_11.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_doors_12.jpg",
+      "alt": "Commercial Glass Doors available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "commercial-doors",
+      "label": "Commercial Doors"
+    },
+    {
+      "file": "commercial_glass_office_partition_13.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_office_partition_14.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_office_partition_15.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_office_partition_16.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_office_partition_17.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_office_partition_18.jpg",
+      "alt": "Commercial Glass Office Partition available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "office-partitions",
+      "label": "Office Partitions"
+    },
+    {
+      "file": "commercial_glass_government_building_19.jpg",
+      "alt": "Commercial Glass Government Building available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "government-projects",
+      "label": "Government Projects"
+    },
+    {
+      "file": "commercial_glass_government_building_20.jpg",
+      "alt": "Commercial Glass Government Building available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "government-projects",
+      "label": "Government Projects"
+    },
+    {
+      "file": "commercial_glass_government_building_21.jpg",
+      "alt": "Commercial Glass Government Building available in McAllen, Mission, Edinburg, Brownsville, RGV",
+      "category": "government-projects",
+      "label": "Government Projects"
+    }
+  ]
+}

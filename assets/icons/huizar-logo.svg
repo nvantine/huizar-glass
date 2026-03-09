@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="blueMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6aaee8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a56b0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- YELLOW RECTANGLE (center pane) -->
+  <rect x="283" y="118" width="74" height="94" fill="#f5a820" />
+
+  <!-- BLUE FRAME (thick border around yellow, with ~14px white gap on all sides) -->
+  <!-- Inner edge of frame: 269,104 → 371,226  (gap of 14px from yellow) -->
+  <!-- Outer edge of frame: 241,76  → 399,254  (frame thickness ~28px) -->
+  <rect x="241" y="76"  width="158" height="28"  fill="url(#blueMain)" /> <!-- top   -->
+  <rect x="241" y="226" width="158" height="28"  fill="url(#blueMain)" /> <!-- bottom-->
+  <rect x="241" y="76"  width="28"  height="178" fill="url(#blueMain)" /> <!-- left  -->
+  <rect x="371" y="76"  width="28"  height="178" fill="url(#blueMain)" /> <!-- right -->
+
+  <!--
+    LEFT DOOR PANEL
+    A trapezoid extending left from the frame.
+    - At the frame (right edge of panel): spans full height of frame  top=76, bottom=254
+    - At the far left (outer edge): spreads wider top=34, bottom=296  AND gets thinner in depth
+    The panel itself has an inner window cutout to show white space (the door glass panel).
+  -->
+  <!-- Left panel outer shape -->
+  <polygon points="155,34  241,76  241,254  155,296" fill="url(#blueMain)" />
+  <!-- Left panel inner cutout (the recessed glass area — white) -->
+  <polygon points="170,58  226,93  226,237  170,272" fill="#0d0d0d;" />
+
+  <!--
+    RIGHT DOOR PANEL (mirror of left)
+  -->
+  <!-- Right panel outer shape -->
+  <polygon points="399,76  485,34  485,296  399,254" fill="url(#blueMain)" />
+  <!-- Right panel inner cutout -->
+  <polygon points="414,93  470,58  470,272  414,237" fill="#0d0d0d;" />
+
+  <!--
+    TOP HORIZONTAL CONNECTOR BARS
+    Thin bar across the very top connecting both panels (like the top rail of the door frame)
+    Gets slightly thinner (tapers) as it approaches center
+  -->
+  <!-- Top bar: trapezoid connecting top of left panel to top of right panel -->
+  <polygon points="155,34  485,34  485,46  155,46" fill="url(#blueMain)" />
+  <!-- But we need it to taper — thicker at sides, thinner toward center -->
+  <!-- Achieved by making it a polygon that bows inward at center top -->
+  <!-- Actually let's just do a thin rectangle for cleanliness -->
+
+  <!-- Bottom bar -->
+  <polygon points="155,284  485,284  485,296  155,296" fill="url(#blueMain)" />
+
+  <!--
+    CORNER DIAGONAL CUTS on the top/bottom bars
+    To create the "open door" look, we mask the center of top/bottom bars
+    so they don't overlap the inner frame — creating a gap at center
+  -->
+
+
+  <!-- ============================================================
+       TEXT
+  ============================================================ -->
+  <text
+    x="320" y="360"
+    text-anchor="middle"
+    font-family="'Arial Black', Arial, sans-serif"
+    font-weight="900"
+    font-size="66"
+    fill="#1a3570"
+    letter-spacing="2"
+  >Hüizar</text>
+
+  <text
+    x="320" y="415"
+    text-anchor="middle"
+    font-family="'Arial Black', Arial, sans-serif"
+    font-weight="900"
+    font-size="58"
+    letter-spacing="1"
+  ><tspan fill="#f5a820">Glass </tspan><tspan fill="#1a3570">Solutions</tspan></text>
+
+</svg>
